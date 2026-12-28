@@ -2,14 +2,14 @@
 
 **Challenge:** Challenge 5: Atlassian Codegeist  
 **Organizer:** Atlassian  
-**Domain:** Domain 2 – Software Development & Cloud Technologies  
+**Domain:** Domain 3 (Registered Atlassian Event – Week 1)  
 **GitHub Repository:** https://github.com/Gowtham18-2007/Open-hiring-challenge  
 
 ---
 
 ## Project Introduction & Week 1 Objectives
 
-This repository organizes my **Week 1 (Days 1–5)** coursework for the **BIT Open Hiring Challenges** under Domain 2 (*Software Development & Cloud Technologies*).  
+This repository organizes my **Week 1 (Days 1–5)** coursework for the **BIT Open Hiring Challenges** (**Domain 3 – Atlassian Codegeist Event**).  
 The mandatory Week 1 objective is to **set up the GitHub repository, verify Python/IDE tooling, practice core programming fundamentals (variables, data types, input/output, conditionals, and loops), and record genuine baseline results with supporting proofs**.
 
 ---
@@ -46,13 +46,15 @@ Atlassian-Codegeist-Week1/
 │   ├── multiplication_table.py   (Executed & screenshot captured)
 │   └── prime_number.py           (Executed & screenshot captured)
 ├── Day5_GitHub_Submission/
-│   └── baseline_results.md
+│   ├── baseline_results.md
+│   └── BIT_Week1_Progress_Report_Atlassian_Codegeist.docx
 └── Screenshots/
     ├── 01_positive_number_output.png
     ├── 02_even_odd_output.png
     ├── 03_largest_of_three_output.png
     ├── 04_multiplication_table_output.png
-    └── 05_prime_number_output.png
+    ├── 05_prime_number_output.png
+    └── 06_github_repository_live.png
 ```
 
 ---

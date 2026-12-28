@@ -1,7 +1,7 @@
 # Week 1 Progress Report – Challenge 5: Atlassian Codegeist
 
 - **Challenge:** Challenge 5 – Atlassian Codegeist
-- **Domain:** Software Development & Cloud Technologies (Domain 2)
+- **Domain:** Domain 3 (Atlassian Event – Week 1)
 - **GitHub Repository:** https://github.com/Gowtham18-2007/Open-hiring-challenge
 - **Reporting Period:** Week 1 (Days 1–5) — *[Enter exact start & end dates]*
 
